@@ -1,1 +1,1 @@
-# About-Java-programming-exercises---University-of-Helsinki-MOOC---Part-2-Week-2
+# mooc-java-week2
